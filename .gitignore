@@ -1,0 +1,10 @@
+*.pkl
+*.joblib
+*.h5
+*.keras
+
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+*.pyc
