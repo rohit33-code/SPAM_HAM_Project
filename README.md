@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # 🚀 SpamShield AI — NLP Based Spam/Ham Classifier
 
 An advanced NLP-based Spam Detection System built using **Python, Machine Learning, TF-IDF, Threshold Tuning, and Flask** with a modern futuristic UI inspired by AI applications.
@@ -170,25 +170,25 @@ Main improvements done:
 
 ## 🌙 Light Mode
 
-![Dark Mode](screenshots/dark_mode.png)
+![Dark Mode](screenshots/dark_page.png)
 
 ---
 
 ## ☀️ Dark Mode
 
-![Light Mode](screenshots/light_mode.png)
+![Light Mode](screenshots/light_page.png)
 
 ---
 
 ## 🚨 Spam Detection Example
 
-![Spam Detection](screenshots/spam_result.png)
+![Spam Detection](screenshots/spam_page.png)
 
 ---
 
 ## ✅ Ham Detection Example
 
-![Ham Detection](screenshots/ham_result.png)
+![Ham Detection](screenshots/ham_page.png)
 
 ---
 
@@ -332,5 +332,4 @@ This project was built not just for accuracy, but to understand:
 - how models behave in real-world scenarios,
 - and how threshold tuning can improve practical spam detection systems.
 =======
-# SPAM_HAM_Project
->>>>>>> fe6776a5f676e06b63fd712a58e2d9c01280028f
+
